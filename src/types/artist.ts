@@ -4,10 +4,7 @@ export type Artist = {
     image: string;
     origin: string;
     description: string;
-    formed?: string;
-    albums: {
-        title: string;
-        year: number;
-        cover: string;
-    }[];
+    genre: string[];
+    albums: string[];
 };
+

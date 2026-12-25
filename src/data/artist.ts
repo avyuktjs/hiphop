@@ -83,14 +83,12 @@ export const artists: Artist[] = [
         name: "Yo Yo Honey Singh",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9GX1MHFlkoGQeVpqO6v89Hf3dQ0FFaUHC4u48cJmxZ2mL4k-ged7xLWbJVfouVCgQcR6Z4KNxseWvtJlrflWGSMmdEyA1MrvXcLmuGA&s=10",
         origin: "Punjab, india",
-        description: " he is really loved singer/rapper"
+        description: " he is really loved singer/rapper",
 
 
 
 
     },
-
-
     {
         id: "mc-stan",
         name: "Altaf Tadavi",
