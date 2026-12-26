@@ -1,14 +1,14 @@
-import { artists } from "./data/artist.ts";
-import ArtistCard from "./components/ArtistCard.tsx";
-import './index.css'
+import { Routes, Route } from "react-router-dom";
+import { artists } from "./data/artist";
+import ArtistCard from "./components/ArtistCard";
+import ArtistPage from "./pages/ArtistPage";
+import "./index.css";
 
-export default function App() {
+function Home() {
   return (
     <main className="container">
       <header className="hero">
-        <h1>
-          A list of hiphop artists i love
-        </h1>
+        <h1>A list of hiphop artists i love</h1>
       </header>
 
       <section className="artists-section">
@@ -24,5 +24,14 @@ export default function App() {
         </div>
       </section>
     </main>
+  );
+}
+
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/artists/:id" element={<ArtistPage />} />
+    </Routes>
   );
 }
