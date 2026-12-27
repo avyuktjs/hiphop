@@ -22,6 +22,8 @@ You can browse through the artists and check out who's featured. Nothing too com
 
 - Node.js
 - npm
+- react
+- typescript
 - A modern web browser
 
 ### Installing
