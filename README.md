@@ -1,12 +1,13 @@
-# Hip-Hop Artists
+# hip hop
 
-A website where I put together some of my favourite hip-hop artists. It features the artists I listen to, along with their pictures and names, all in one place.
+a website that puts together the artist i love listening to + ive been listening 
+
 
 ## Description
 
-Hip-hop has a lot of artists worth discovering, and this is my little corner of the internet dedicated to some of my favourites. I built this website to bring them together in a simple, visual way.
+Hiphop has lots of artists discoverable but this list is my personal one this includes artists of DHH(dei hiphop) and it also includes there 
+EPs, Albums, Mixtapes 
 
-You can browse through the artists and check out who's featured. Nothing too complicated — just a website about music I enjoy.
 
 **Live website:** https://hiphop.avyukt.cyou/
 
@@ -16,15 +17,12 @@ You can browse through the artists and check out who's featured. Nothing too com
 <img width="1353" height="816" alt="image" src="https://github.com/user-attachments/assets/ee9e3bcf-899b-4b77-b2ed-03cb8eb646a4" />
 
 
+
 ## Getting Started
 
 ### Dependencies
-
-- Node.js
-- npm
 - react
 - typescript
-- A modern web browser
 
 ### Installing
 
